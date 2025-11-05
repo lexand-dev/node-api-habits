@@ -1,0 +1,4 @@
+@token = eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IjliYWNjNjQ3LWM5NzktNGZjZC04ZTEyLTk2OTFkNDk1N2FmMyIsImVtYWlsIjoiYWxleGFuZGVyc3NAYWxleC5jb20iLCJ1c2VybmFtZSI6InRlc3R1c2Vyc3NzIiwiaWF0IjoxNzYxMzM2NTg4LCJleHAiOjE3NjE5NDEzODh9.WITEPKO5CMOMsSU4XB4I0XIkuYSygqrmGwBHWhwPjrE
+
+GET http://localhost:3000/api/habits HTTP/1.1
+Authorization: Bearer {{token}}

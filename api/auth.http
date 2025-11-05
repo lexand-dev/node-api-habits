@@ -1,0 +1,10 @@
+// GET http://localhost:3000/health HTTP/1.1
+
+POST http://localhost:3000/api/auth/login HTTP/1.1
+Content-Type: application/json
+
+{
+  "username": "test",
+  "email": "alexanderss@alex.com",
+  "password": "password123"
+}

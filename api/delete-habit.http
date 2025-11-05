@@ -1,0 +1,5 @@
+@token = eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IjliYWNjNjQ3LWM5NzktNGZjZC04ZTEyLTk2OTFkNDk1N2FmMyIsImVtYWlsIjoiYWxleGFuZGVyc3NAYWxleC5jb20iLCJ1c2VybmFtZSI6InRlc3R1c2Vyc3NzIiwiaWF0IjoxNzYxMzM2NTg4LCJleHAiOjE3NjE5NDEzODh9.WITEPKO5CMOMsSU4XB4I0XIkuYSygqrmGwBHWhwPjrE
+
+DELETE  http://localhost:3000/api/habits/34a29b80-9b06-4b3a-aae9-bdaa0163be5c HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer {{token}}
